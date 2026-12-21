@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>总攻催眠改变世界常识_催眠叙事创作与设定解析_世界观构建指南</title>
+<meta name="description" content="围绕总攻催眠改变世界常识的原创叙事品牌站，提供设定解析、角色关系、章节资讯与世界观构建指南，助你系统梳理催眠设定与常识改写逻辑。">
+<meta name="keywords" content="总攻催眠改变世界常识,催眠叙事,世界观设定,常识改写,角色关系,原创设定">
+<meta property="og:type" content="website">
+<meta property="og:title" content="总攻催眠改变世界常识_催眠叙事创作与设定解析">
+<meta property="og:description" content="总攻催眠改变世界常识主题站，提供设定解析、角色关系、章节资讯与世界观构建指南。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c2b;
+  --ink-soft:#3a4457;
+  --paper:#f5f7fb;
+  --card:#ffffff;
+  --brand:#4b3fbd;
+  --brand-deep:#2c2470;
+  --accent:#e8a33d;
+  --mint:#1fa79b;
+  --line:#dfe4ef;
+  --shadow:0 10px 30px rgba(28,36,64,.10);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(.95rem,.35vw + .88rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.wrap{width:min(100% - 2.6rem,var(--max));margin-inline:auto;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,247,251,.86);
+  backdrop-filter:blur(12px) saturate(1.4);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.02rem;letter-spacing:.02em;color:var(--brand-deep);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--mint));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(75,63,189,.32);
+}
+.logo-text small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em;line-height:1.2;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  width:2.6rem;height:2.6rem;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);cursor:pointer;
+}
+.menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;margin-left:auto;}
+.menu a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.9rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus-visible{background:#e9ebfd;color:var(--brand-deep);text-decoration:none;}
+.menu a.is-active{background:var(--brand);color:#fff;}
+.search-box{margin-left:.6rem;position:relative;}
+.search-box input{
+  width:11rem;padding:.5rem .8rem .5rem 2rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.86rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a0b8;}
+.search-box .ico{position:absolute;left:.6rem;top:50%;transform:translateY(-50%);font-size:.82rem;color:#8d9ab4;}
+.search-tip{
+  position:absolute;right:0;top:calc(100% + .4rem);
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+  font-size:.78rem;color:var(--ink-soft);box-shadow:var(--shadow);white-space:nowrap;display:none;
+}
+.search-tip.show{display:block;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#221a5c 0%,#3b2f9e 45%,#1fa79b 115%);
+  color:#fff;padding:clamp(3rem,7vw,5.4rem) 0 clamp(3.2rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 78% 20%,rgba(232,163,61,.28),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.75rem,4.1vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:#ffd98a;}
+.hero-lead{font-size:clamp(.95rem,1.4vw,1.08rem);color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.92rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1e02;box-shadow:0 10px 22px rgba(232,163,61,.32);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 26px rgba(232,163,61,.42);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 26px 60px rgba(10,8,40,.45);
+  background:rgba(255,255,255,.08);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  font-size:.78rem;color:rgba(255,255,255,.8);padding:.7rem .95rem;line-height:1.6;
+  border-top:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:2.4rem;
+  position:relative;z-index:1;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;
+  padding:.8rem 1rem;
+}
+.hero-stats b{display:block;font-size:1.32rem;color:#ffd98a;line-height:1.3;}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.82);}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:52rem;margin-bottom:clamp(1.6rem,3.5vw,2.4rem);}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.2em;color:var(--brand);
+  background:#e9e9fd;padding:.28rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.35;margin:0 0 .7rem;font-weight:800;}
+.sec-head p{margin:0;color:var(--ink-soft);}
+h3{font-size:clamp(1.02rem,1.6vw,1.2rem);margin:1.4rem 0 .5rem;font-weight:800;}
+.bg-white{background:var(--card);border-block:1px solid var(--line);}
+
+/* ---------- about / intro ---------- */
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:start;}
+.prose p{margin:0 0 1rem;color:var(--ink-soft);}
+.prose strong{color:var(--ink);}
+.pull {
+  border-left:4px solid var(--accent);padding:.9rem 1.1rem;background:#fffaf0;border-radius:0 12px 12px 0;
+  color:#6a4a0c;font-size:.95rem;margin:1.2rem 0;
+}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.fact-list li{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.92rem;color:var(--ink-soft);
+}
+.fact-list li b{color:var(--brand-deep);}
+.fact-list .dot{
+  flex:0 0 auto;width:.62rem;height:.62rem;border-radius:50%;margin-top:.62rem;
+  background:linear-gradient(140deg,var(--brand),var(--mint));
+}
+
+/* ---------- pillars / cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.15rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9cdf5;}
+.card-ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:#eceafe;color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card h3{margin:0 0 .45rem;font-size:1.04rem;}
+.card p{margin:0;color:var(--ink-soft);font-size:.9rem;}
+.card ul{margin:.85rem 0 0;padding-left:1.05rem;color:var(--ink-soft);font-size:.88rem;}
+.card ul li{margin-bottom:.3rem;}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(75,63,189,.28);}
+.empty-note{display:none;color:var(--ink-soft);font-size:.9rem;padding:.8rem 0;}
+.empty-note.show{display:block;}
+
+/* ---------- chapters ---------- */
+.chapter-list{display:grid;gap:1rem;}
+.chapter{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1.1rem;align-items:center;
+  transition:box-shadow .2s,border-color .2s;
+}
+.chapter:hover{box-shadow:var(--shadow);border-color:#c9cdf5;}
+.chapter-no{
+  font-weight:800;font-size:1.05rem;color:#fff;background:linear-gradient(140deg,var(--brand-deep),var(--brand));
+  width:3rem;height:3rem;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
+}
+.chapter h3{margin:0 0 .25rem;font-size:1rem;}
+.chapter p{margin:0;font-size:.88rem;color:var(--ink-soft);}
+.chapter .meta{font-size:.76rem;color:#8492ac;margin-top:.35rem;display:block;}
+.chapter-actions{display:flex;gap:.4rem;flex-direction:column;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .7rem;
+  font-size:.78rem;font-weight:700;color:var(--ink-soft);cursor:pointer;display:flex;align-items:center;gap:.3rem;
+  transition:all .18s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.icon-btn.is-liked{background:#ffeef2;border-color:#f0a9bd;color:#b3204c;}
+.icon-btn.is-saved{background:#eaf6f1;border-color:#8fd0b8;color:#0e6e55;}
+
+/* ---------- timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.72rem;top:.5rem;bottom:.5rem;width:2px;background:linear-gradient(var(--brand),var(--mint));
+  opacity:.5;
+}
+.timeline li{position:relative;padding:0 0 1.4rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.15rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.78rem;font-weight:800;color:var(--mint);letter-spacing:.06em;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.96rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;gap:.7rem;align-items:center;
+}
+.faq-q:hover{background:#f7f8fe;}
+.faq-q .marker{
+  margin-left:auto;flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:#eceafe;color:var(--brand-deep);display:grid;place-items:center;font-size:.86rem;
+  transition:transform .22s,background .22s;
+}
+.faq-item.is-open .faq-q .marker{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.9rem;}
+.faq-item.is-open .faq-a{display:block;}
+
+/* ---------- subscribe ---------- */
+.subscribe{
+  background:linear-gradient(120deg,#1b1748,#3a2f96 70%,#16847b);
+  border-radius:22px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;
+}
+.subscribe h2{margin:0 0 .6rem;}
+.subscribe p{margin:0;color:rgba(255,255,255,.86);font-size:.94rem;}
+.sub-form{display:flex;gap:.55rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 12rem;padding:.75rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.9rem;min-width:0;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7);}
+.sub-form input:focus{background:rgba(255,255,255,.2);outline:2px solid var(--accent);outline-offset:1px;}
+.form-msg{font-size:.82rem;margin-top:.6rem;color:#ffd98a;min-height:1.2em;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#12182a;color:#c3cbe0;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(1.3rem,3vw,2.4rem);}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.86rem;}
+.site-footer li{margin-bottom:.42rem;}
+.site-footer a{color:#c3cbe0;}
+.site-footer a:hover{color:#ffd98a;text-decoration:none;}
+.footer-brand p{font-size:.87rem;color:#9da8c2;max-width:26rem;}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.02rem;margin-bottom:.8rem;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.79rem;color:#8a95b0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- back to top + toast ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(75,63,189,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12182a;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.85rem;
+  box-shadow:0 12px 28px rgba(10,14,30,.4);opacity:0;visibility:hidden;transition:all .25s;z-index:90;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .intro-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center;}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem 1.3rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .menu.open{display:flex;}
+  .menu a{padding:.7rem .6rem;}
+  .search-box{margin:.5rem 0 0;width:100%;}
+  .search-box input{width:100%;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .header-inner .search-box{order:3;}
+  .chapter{grid-template-columns:auto 1fr;gap:.85rem;}
+  .chapter-actions{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.1rem 0;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+  .wrap{width:min(100% - 1.8rem,var(--max));}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="总攻催眠改变世界常识 首页">
+      <span class="logo-mark" aria-hidden="true">总</span>
+      <span class="logo-text">总攻催眠改变世界常识<small>WORLD · REWRITE · ARCHIVE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainMenu" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="menu" id="mainMenu">
+        <li><a href="#about" class="is-active">主题解读</a></li>
+        <li><a href="#pillars">设定支柱</a></li>
+        <li><a href="#chapters">章节档案</a></li>
+        <li><a href="#timeline">更新脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅交流</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <span class="ico" aria-hidden="true">🔍</span>
+      <input type="search" id="siteSearch" placeholder="搜索设定 / 关键词" aria-label="站内关键词搜索">
+      <div class="search-tip" id="searchTip"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">总攻催眠改变世界常识<br><span>让每一次设定改写都有据可循</span></h1>
+        <p class="hero-lead">围绕「总攻催眠改变世界常识」这一核心命题，我们整理出一套完整的设定解读体系：从催眠机制如何被建立，到常识改写如何影响人物关系与社会秩序，再到叙事节奏的取舍与伏笔回收，逐层拆开讲清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pillars">查看设定支柱</a>
+          <a class="btn btn-ghost" href="#chapters">浏览章节档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="夜晚书桌上摊开的笔记本与台灯，象征总攻催眠改变世界常识的设定推演场景">
+        <figcaption>设定推演现场：从一句话的核心概念，到一张可被反复引用的常识改写图谱。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap hero-stats">
+      <div><b>6</b><span>大设定支柱</span></div>
+      <div><b>128</b><span>条常识改写记录</span></div>
+      <div><b>24</b><span>个核心角色档案</span></div>
+      <div><b>12</b><span>期世界观更新</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">主题解读</span>
+        <h2 id="aboutTitle">什么是「总攻催眠改变世界常识」的叙事内核</h2>
+        <p>这个命题之所以耐读，不在于催眠本身自带多少奇观，而在于它把「约定俗成的常识」当作可以被反复校准的对象，从而让每一次冲突都有可推演的因果链。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p>在「总攻催眠改变世界常识」的解读框架里，<strong>总攻</strong>并不只是力量层级的通称，更是一种叙事位置：它要求主导方始终掌握信息差、节奏差与情绪差，而不是单纯靠压制取胜。当主导方通过催眠手段介入环境认知时，最先被改写的往往不是人的记忆，而是人们对「这本来就应该如此」的判断。</p>
+          <p>所谓<strong>常识改写</strong>，本质上是把一个群体共享的默认前提替换成另一个前提。例如「排队要按先后」被改成「排队按贡献排序」，一个看似微小的规则变动，会顺着资源分配、人际信任、权力结构一路传导，最终改变整座城市的运行方式。这正是该题材最值得展开的部分：它奖励严谨的世界观推演，惩罚随意发散的奇观堆叠。</p>
+          <p>而<strong>催眠</strong>在该设定中被刻意削减了「一按即中」的廉价感：它需要前置条件、需要目标的心理锚点、需要维持成本，也存在失效与反噬。正因如此，主导方在推动常识改写时必须做出取舍——改哪一条、改到什么程度、什么时候停止改写并开始巩固，这些问题构成了剧情真正的张力来源。</p>
+          <div class="pull">一条经得起推敲的常识改写，应该能回答三件事：谁受益、谁受损、失效后会发生什么。</div>
+          <p>我们把这些讨论沉淀成一套可复用的观察方法：先看前提，再看传导，最后看代价。读者用这套方法回看任何一段「总攻催眠改变世界常识」相关的文本，都能更快找到它的支点与裂缝，也更容易发现自己被作者牵着走的那个瞬间。</p>
+        </div>
+        <div>
+          <ul class="fact-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>前提层</b>：被改写的规则原本依赖什么信念？改写后由什么新的信念替代？</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>传导层</b>：规则变化会先冲击哪条社会链条，再溢出到哪些日常场景？</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>代价层</b>：维持这套常识改写需要付出什么，失效时会以什么形式暴露？</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>节奏层</b>：何时推进改写、何时转入巩固，决定了整段叙事的呼吸感。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>伦理层</b>：当主导方掌握改写权，人物的自我约束比能力上限更值得书写。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section id="pillars" class="bg-white" aria-labelledby="pillarsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">设定支柱</span>
+        <h2 id="pillarsTitle">六大支柱：支撑「常识改写」不塌方的结构</h2>
+        <p>设定如果只靠单一概念支撑，很容易在中段乏力。以下六个支柱分别对应机制、人物、秩序、代价、叙事与风格，任何一项缺位都会被读者感知到。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◎</div>
+          <h3>催眠机制</h3>
+          <p>机制的可信度决定了整个题材的地基。我们把催眠拆成锚点设定、诱导路径、维持成本与阻断条件四段，每一段都留有可被反制的接口。</p>
+          <ul>
+            <li>锚点必须与目标真实经历挂钩</li>
+            <li>维持成本随覆盖范围指数上升</li>
+            <li>强情绪波动可短暂破坏诱导</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">★</div>
+          <h3>总攻位置</h3>
+          <p>主导方的强势应体现在信息与判断，而非单纯的压迫。我们为「总攻」设计了多套行为准则，用来区分掌控与蛮横在文本中的不同质感。</p>
+          <ul>
+            <li>先建立可对话的边界，再施加改写</li>
+            <li>不追求一次到位，允许保留旧常识的缓冲区</li>
+            <li>对失控后果承担显性责任</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◈</div>
+          <h3>常识图谱</h3>
+          <p>把城市里被默认接受的规则整理成可查询的图谱，标注每条规则的来源、覆盖人群与脆弱点，让改写动作有坐标可以落点。</p>
+          <ul>
+            <li>规则之间区分主从关系</li>
+            <li>标注每条规则的第一个受冲击场景</li>
+            <li>用颜色区分「已改写」「正在过渡」「已崩解」</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">⚖</div>
+          <h3>代价与反噬</h3>
+          <p>任何改写都不是免费的午餐。覆盖越广，维持成本越高，反噬形式也越具体：记忆错乱、规则冲突、群体性的意义感空洞。</p>
+          <ul>
+            <li>反噬以延迟方式显现</li>
+            <li>冲突规则会在边界处产生执行撕裂</li>
+            <li>代价需与角色选择直接绑定</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">✎</div>
+          <h3>叙事节奏</h3>
+          <p>改写是动词，巩固是名词。一段好的叙事需要交替使用二者：改写负责制造位移，巩固负责让读者相信新秩序确实站住了脚。</p>
+          <ul>
+            <li>三幕之间避免连续两次同等强度改写</li>
+            <li>每次改写后留出一段日常描写消化</li>
+            <li>关键转折前回收至少一个前置锚点</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◇</div>
+          <h3>风格与文脉</h3>
+          <p>克制的笔法更能承载宏大的命题。我们主张用具体细节替代抽象形容：与其写「世界被改变」，不如写某个人在饭桌上突然忘记了排队的理由。</p>
+          <ul>
+            <li>拒绝以形容词堆叠代替因果</li>
+            <li>让日常物件成为改写痕迹的载体</li>
+            <li>保留方言与口语的粗粝质感</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">章节档案</span>
+        <h2 id="chaptersTitle">按主题筛选：常识改写档案的阅读入口</h2>
+        <p>每一份档案对应一次具体的常识改写事件，记录触发条件、传导路径与最终结果。点击筛选标签快速定位，点赞与收藏会即时记录你的选择。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="档案标签筛选">
+        <button class="chip is-on" data-filter="all">全部档案</button>
+        <button class="chip" data-filter="mechanism">机制解析</button>
+        <button class="chip" data-filter="order">秩序重构</button>
+        <button class="chip" data-filter="character">人物档案</button>
+        <button class="chip" data-filter="cost">代价与反噬</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-cat="mechanism" data-keywords="锚点 诱导 机制 催眠">
+          <div class="chapter-no">01</div>
+          <div>
+            <h3>锚点与诱导：一条常识被改写的完整路径</h3>
+            <p>从「先来后到」到「按贡献排序」，一条排队规则的变化如何撬动整条商业街的资源流向。档案记录了锚点选择、诱导窗口以及三处失败尝试。</p>
+            <span class="meta">机制解析 · 更新于 2026-11-28 · 阅读 4,216</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="132"><span aria-hidden="true">👍</span> <span class="n">132</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="order" data-keywords="秩序 重构 常识 社会">
+          <div class="chapter-no">02</div>
+          <div>
+            <h3>秩序重构：当信任默认值被整体下调</h3>
+            <p>把「陌生人默认可信」调降为「陌生人默认需验证」，城市并未停摆，但每一次交易都多出了一次沉默的确认。档案追踪了三十天内六个场景的连锁反应。</p>
+            <span class="meta">秩序重构 · 更新于 2026-11-21 · 阅读 3,884</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="96"><span aria-hidden="true">👍</span> <span class="n">96</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="character" data-keywords="人物 关系 总攻 档案">
+          <div class="chapter-no">03</div>
+          <div>
+            <h3>人物档案：三种对改写持不同态度的合作者</h3>
+            <p>顺从者、怀疑者与执行者构成主导方的三种镜像。他们对待常识改写的态度差异，往往比能力高低更能决定一段叙事的走向。</p>
+            <span class="meta">人物档案 · 更新于 2026-11-14 · 阅读 3,102</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="78"><span aria-hidden="true">👍</span> <span class="n">78</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="cost" data-keywords="代价 反噬 失效 维持">
+          <div class="chapter-no">04</div>
+          <div>
+            <h3>代价与反噬：覆盖越广，维持成本越高</h3>
+            <p>一次覆盖全城的常识改写，在第十四天出现第一批执行撕裂。档案还原了反噬的三种形态，并给出一套可供写作者参考的延迟显现模型。</p>
+            <span class="meta">代价与反噬 · 更新于 2026-11-07 · 阅读 2,940</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="61"><span aria-hidden="true">👍</span> <span class="n">61</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="mechanism" data-keywords="关键词 过滤 常识 改写">
+          <div class="chapter-no">05</div>
+          <div>
+            <h3>机制解析：常识改写的边界条件与缓冲区</h3>
+            <p>并非所有规则都适合被改写。档案总结了三类抗性较强的常识，以及如何在改写中保留缓冲区，让旧秩序平滑退场而不引发剧烈反弹。</p>
+            <span class="meta">机制解析 · 更新于 2026-10-30 · 阅读 2,615</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="54"><span aria-hidden="true">👍</span> <span class="n">54</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="order" data-keywords="日常 场景 餐桌 秩序">
+          <div class="chapter-no">06</div>
+          <div>
+            <h3>日常切片：饭桌上的秩序是如何被重新协商的</h3>
+            <p>比起宏大场面，一顿晚饭里的座位安排更能检验常识改写的深浅。档案记录了一次家庭聚餐中，长辈与晚辈如何重新分配发言的先后次序。</p>
+            <span class="meta">秩序重构 · 更新于 2026-10-22 · 阅读 2,388</span>
+          </div>
+          <div class="chapter-actions">
+            <button class="icon-btn js-like" data-count="47"><span aria-hidden="true">👍</span> <span class="n">47</span></button>
+            <button class="icon-btn js-save"><span aria-hidden="true">☆</span> <span class="t">收藏</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">该标签下暂无档案，请切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="bg-white" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">更新脉络</span>
+        <h2 id="timelineTitle">世界观更新与话题动向</h2>
+        <p>设定并非一成不变。以下记录了近期围绕「总攻催眠改变世界常识」的几项重要更新与讨论方向，帮助读者按时间线建立整体印象。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>常识图谱完成年度校准</h3>
+          <p>新增 17 条当代生活场景下的默认规则条目，并标注各自的脆弱点。其中关于「信息公开的默认时机」一条，在讨论区引发了关于效率与隐私的持续争论。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>反噬延迟显现模型发布</h3>
+          <p>模型提出反噬强度与改写覆盖面积、维持时长同时相关，并给出三条可供写作者直接使用的判断阈值，用于决定何时让代价显形。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>主导方行为准则第二版上线</h3>
+          <p>第二版强调「可对话边界」的重要性，删去了旧版中三条过于强调压制力的条目，并补充了关于失控责任承担的具体描述方式。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-05">2026 年 10 月 5 日</time>
+          <h3>新增「失效现场」档案分类</h3>
+          <p>开始系统性收录改写失效的现场记录。这些失败案例被视为理解机制边界最直接的样本，也为后续写作提供了可对照的反例。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+          <h3>意象词库开放检索</h3>
+          <p>整理日常物件与常识改写之间的对应关系，例如红绿灯的暂停时长、车站时刻表的字体大小，均可作为改写痕迹的载体供写作者选用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于主题阅读与设定的高频疑问</h2>
+        <p>以下问题来自读者留言与讨论区整理，覆盖设定严谨性、人物处理与写作顺序几个方面。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「总攻催眠改变世界常识」是否必须依赖超自然设定？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必。该命题的核心是认知前提的替换，催眠只是其中一种解释外壳。它同样可以借由信息差、心理暗示或制度设计来完成。选择超自然外壳的好处在于改写可以被直观展示，坏处在于必须额外为机制补上边界；选择现实外壳则更考验作者的耐心与细节观察。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">常识改写写到什么程度才算合理，不至于让读者出戏？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>判断标准不是改写的数量，而是每次改写之后是否有人物为之付出具体行动。只要新常识在生产生活中产生了可观察的痕迹，比如多出的一道确认流程、少掉的一句寒暄，读者就愿意相信它。反之，若改写只存在于叙述者的宣告里，信任便会迅速流失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">主导方人物如何避免流于单薄的「无敌」形象？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>给他一个明确的、与能力无关的限制：时间、精力、或者一条不愿越过的自我约束。除此之外，让他在改写之后仍要面对执行层面的琐碎难题，比让他战胜更强的对手更能塑造厚度。读者记住的往往是他在两条规则冲突时如何取舍，而不是他一次性推翻了多少常识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">开始写作时，应该先搭常识图谱还是先定人物？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议两条线并行：先写下三条你打算改写的常识，再为每条找出一个会因此生活受扰的具体人物。常识提供冲突坐标，人物提供情绪落点，两者在草稿阶段交替推进，能有效避免写到中段时只剩设定而无人可写。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站档案与讨论内容能否直接引用？<span class="marker" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>档案中的设定解析与方法论内容欢迎在注明来源的前提下引用与讨论。涉及具体创作者作品的情节描述，请以原作为准，本站仅提供解读视角与结构整理，不替代原始文本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="joinTitle">订阅设定更新，获取常识图谱月报</h2>
+          <p>每月一期，内容包含新增常识条目、反噬案例复盘与写作者提问整理。留下邮箱即可加入，随时可退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱" required>
+            <button type="submit" class="btn btn-primary">订阅月报</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">总</span>总攻催眠改变世界常识</div>
+        <p>专注「总攻催眠改变世界常识」的设定解读与世界观构建方法，为写作者与读者提供可推演的常识改写坐标、人物档案与代价模型。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">主题解读</a></li>
+          <li><a href="#pillars">设定支柱</a></li>
+          <li><a href="#chapters">章节档案</a></li>
+          <li><a href="#timeline">更新脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#chapters">催眠叙事机制</a></li>
+          <li><a href="#chapters">常识改写图谱</a></li>
+          <li><a href="#pillars">秩序重构方法</a></li>
+          <li><a href="#faq">写作顺序建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与共建</h4>
+        <ul>
+          <li><a href="#join">订阅设定月报</a></li>
+          <li><a href="#chapters">提交档案建议</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 总攻催眠改变世界常识 · 设定解读与世界观构建平台</span>
+      <span>页面内容为原创设定解读，欢迎注明来源引用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mainMenu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* ---------- active nav on scroll ---------- */
+  var sections = ['about','pillars','chapters','timeline','faq','join'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(menu.querySelectorAll('a'));
+  function syncActive(){
+    var pos = window.scrollY + 140, current = 'about';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- search filter with feedback ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchTip = document.getElementById('searchTip');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var activeCat = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(c){
+      var catOk = (activeCat === 'all') || (c.dataset.cat === activeCat);
+      var text = (c.textContent + ' ' + (c.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      c.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    document.getElementById('emptyNote').classList.toggle('show', visible === 0);
+    if(kw){
+      searchTip.textContent = visible > 0 ? ('匹配到 ' + visible + ' 份档案') : '未找到相关档案，试试「机制」「秩序」等词';
+      searchTip.classList.add('show');
+    } else {
+      searchTip.classList.remove('show');
+    }
+  }
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('blur', function(){ setTimeout(function(){ searchTip.classList.remove('show'); }, 1600); });
+
+  /* ---------- tag chips ---------- */
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click', function(){
+      document.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeCat = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  /* ---------- like / save ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    var base = parseInt(btn.dataset.count, 10);
+    var num = btn.querySelector('.n');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持这份设定档案' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.querySelector('.t').textContent = saved ? '已收藏' : '收藏';
+      btn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      showToast(saved ? '已加入收藏，稍后可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- subscribe form ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      formMsg.textContent = '邮箱格式似乎不正确，请检查后再提交。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！下一期设定月报将发送至 ' + val + '。';
+    subEmail.value = '';
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "总攻催眠改变世界常识",
+      "url": "#",
+      "description": "围绕总攻催眠改变世界常识的设定解读与世界观构建平台，提供常识改写图谱、人物档案与代价模型。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "总攻催眠改变世界常识",
+      "description": "专注总攻催眠改变世界常识主题的原创叙事研究与设定整理。",
+      "url": "#"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "「总攻催眠改变世界常识」是否必须依赖超自然设定？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必。该命题的核心是认知前提的替换，催眠只是其中一种解释外壳，也可以借由信息差、心理暗示或制度设计来完成。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "常识改写写到什么程度才算合理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "判断标准是每次改写之后是否有人物为之付出具体行动，只要新常识在生产生活中产生了可观察的痕迹，读者就愿意相信。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "主导方人物如何避免流于单薄的「无敌」形象？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "给他一个与能力无关的限制，并让他在改写之后仍要面对执行层面的琐碎难题，读者记住的往往是他在规则冲突时如何取舍。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
